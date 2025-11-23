@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worldwide Inflation Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 Worldwide Inflation Dashboard</h1>
+            <p class="subtitle">Real-time inflation data from major economies</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Global Average</div>
+                <div class="stat-value" id="global-avg">--</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Highest</div>
+                <div class="stat-value" id="highest">--</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Lowest</div>
+                <div class="stat-value" id="lowest">--</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Countries Tracked</div>
+                <div class="stat-value" id="countries-count">--</div>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <h2>Inflation Rates by Country</h2>
+            <canvas id="inflationChart"></canvas>
+        </div>
+
+        <div class="chart-container">
+            <h2>Inflation Trends (2023-2024)</h2>
+            <canvas id="trendChart"></canvas>
+        </div>
+
+        <div class="data-table">
+            <h2>Detailed Country Data</h2>
+            <table id="inflationTable">
+                <thead>
+                    <tr>
+                        <th>Country</th>
+                        <th>Current Rate</th>
+                        <th>Previous Month</th>
+                        <th>Change</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                </tbody>
+            </table>
+        </div>
+
+        <footer>
+            <p>Last Updated: <span id="lastUpdate">--</span></p>
+            <p class="disclaimer">Sample data for demonstration purposes</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

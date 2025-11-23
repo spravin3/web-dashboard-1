@@ -1,0 +1,16 @@
+{
+  "name": "worldwide-inflation-dashboard",
+  "version": "1.0.0",
+  "description": "A simple web dashboard for worldwide inflation data",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080",
+    "build": "echo 'Build complete - static site ready for deployment'"
+  },
+  "keywords": ["inflation", "dashboard", "economics"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
